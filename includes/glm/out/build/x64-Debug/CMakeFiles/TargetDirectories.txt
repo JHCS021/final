@@ -1,0 +1,2 @@
+C:/Users/hywsb/Downloads/proyecto_final_estructuras_MinGW/includes/glm/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/hywsb/Downloads/proyecto_final_estructuras_MinGW/includes/glm/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

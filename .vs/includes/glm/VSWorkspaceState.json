@@ -1,0 +1,8 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "includes\\glm\\out\\build\\x64-Debug",
+      "includes\\glm\\out\\install\\x64-Debug"
+    ]
+  }
+}
